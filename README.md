@@ -9,15 +9,13 @@ DeepSeek Harness（dsh）Web 端的皮肤管理器：内置多套亮/暗主题�
 ### 方式一：GitHub 直装（推荐，无需 clone）
 
 ```sh
-dsh plugin --profile web add -w github:你的用户名/dsh-skin-studio
+dsh plugin --profile web add -w github:cc220926/dsh-skin-studio
 ```
-
-把 `你的用户名` 换成实际的 GitHub 用户名。
 
 ### 方式二：先 clone 再装
 
 ```sh
-git clone https://github.com/你的用户名/dsh-skin-studio
+git clone https://github.com/cc220926/dsh-skin-studio
 dsh plugin --profile web add -w ./dsh-skin-studio
 ```
 
